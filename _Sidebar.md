@@ -1,5 +1,5 @@
   * [Home](https://github.com/Touhma/DSP_Plugins/wiki)
-  * [Installation]()
+  * [Installation](https://github.com/Touhma/DSP_Plugins)
   * Usage :
     * [Planet Size](https://github.com/Touhma/DSP_Plugins/wiki/Planet-Size)
     * [Star System Generation](https://github.com/Touhma/DSP_Plugins/wiki/Star-System-Generation)
