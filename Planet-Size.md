@@ -1,5 +1,7 @@
 # Galactic Scale Plug-In - Planet Size
 
+## Validated for 1.1.3 Beta 
+
 ## Generalities 
 
 The vanilla game have 3 types of bodies in it's vanilla generation :
