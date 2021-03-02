@@ -6,7 +6,7 @@
 
 ### The configuration is splitted in 3 differents parts : 
 
-* The parameters for the systems 
+* [The Parameters for the systems](https://github.com/Touhma/DSP_Plugins/wiki/Systems-parameters)
 * The parameters for how the systems are organized
 * The parameters for the anomalies in the system
 
