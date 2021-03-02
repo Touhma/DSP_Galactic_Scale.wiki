@@ -54,14 +54,14 @@ Here are the Parameters :
 The Final result will take **BaseTelluricSize** and randomly add or remove **BaseTelluricSizeVariationFactor** but keeping the value between **MinTelluricSize** & **MaxTelluricSize**
 
 ### Gas Giant Size
-Now this one is a bit more tricky. As I said before, the scale of the gasgiant have a value of 10 so keep in mind your value will be x10. 
-A value of 80 will lead to a size of 800 etc ... 
+Now this one is a bit more tricky. As I said before, the scale of the gasgiant have a value of 10 so keep in mind your value will be divided by 10. 
+A value of 800 will lead to a size of 80 that will be scaled back to 800 ( yeah complicated but that's how it work ^^ ) etc ... 
 
 **BaseGasGiantSize**
-* This should be an integer : Default --> 280
+* This should be an integer : Default --> 2000
 
 **BaseGasGiantSizeVariationFactor**
-* This should be an integer : Default --> 80
+* This should be an integer : Default --> 1200
 
 The Final result will take **BaseGasGiantSize** and randomly add or remove **BaseGasGiantSizeVariationFactor** 
 
