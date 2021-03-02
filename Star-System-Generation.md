@@ -4,11 +4,12 @@
 
 ## Generalities 
 
-### The configuration is splitted in 3 differents parts : 
+### The configuration is splitted in 4 differents parts : 
 
 * [The Parameters for the systems](https://github.com/Touhma/DSP_Plugins/wiki/Systems-parameters)
-* The parameters for how the systems are organized
-* The parameters for the anomalies in the system
+* [The parameters for how the systems are organized](https://github.com/Touhma/DSP_Plugins/wiki/Systems-Organization)
+* [The parameters for the anomalies in the system](https://github.com/Touhma/DSP_Plugins/wiki/Systems-anomalies)
+* [The Orbits Mechanisms](https://github.com/Touhma/DSP_Plugins/wiki/Orbits-Mechanics)
 
 
 
