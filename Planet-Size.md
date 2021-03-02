@@ -55,7 +55,7 @@ The Final result will take **BaseTelluricSize** and randomly add or remove **Bas
 
 ### Gas Giant Size
 Now this one is a bit more tricky. As I said before, the scale of the gasgiant have a value of 10 so keep in mind your value will be divided by 10. 
-A value of 800 will lead to a size of 80 that will be scaled back to 800 ( yeah complicated but that's how it work ^^ ) etc ... 
+A value of 800 will lead to a size 800 in the end ( the vanilla size )
 
 **BaseGasGiantSize**
 * This should be an integer : Default --> 2000
