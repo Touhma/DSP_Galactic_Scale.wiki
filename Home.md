@@ -1,2 +1,3 @@
-# Galactic Scale Configurations
+# Galactic Scale Mod Wiki 
 
+Choose in the sidebar --> 
