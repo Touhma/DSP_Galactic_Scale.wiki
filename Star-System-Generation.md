@@ -1,7 +1,5 @@
 # Galactic Scale Plug-In - Star System Generation 
 
-## Validated for 1.1.3 Beta 
-
 ## Generalities 
 
 ### The configuration is splitted in 4 differents parts : 
