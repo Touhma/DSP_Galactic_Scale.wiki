@@ -1,4 +1,4 @@
-  * [Home]()
+  * [Home](https://github.com/Touhma/DSP_Plugins/wiki)
   * [Installation]()
   * Usage :
     * [Planet Size](https://github.com/Touhma/DSP_Plugins/wiki/Planet-Size)
