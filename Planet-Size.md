@@ -2,42 +2,37 @@
 
 ## Generalities 
 
-The vanilla game have 3 types of bodies in it's vanilla generation :
-* Telluric planets
-* Gas Giant 
-* Moons orbiting around Gas Giant
+The vanilla game has 3 types of planitary bodies that it generates:
+* Telluric planets (Rocky Planets - such as Mercury, Earth, Mars, etc. in our own Solar System)
+* Gas Giant planets (Also known as Jovian planets - Saturn, Jupiter, Neptune, etc. in our own Solar System) 
+* Moons orbiting around Gas Giants (limited to Telluric types for now)
 
 Inside the vanilla game the telluric planets & the moons are the same size.
-The Planet Size Module , allow you to customize the size of the planets in the universe. 
+The Planet Size Module, allows you to customize the size of the planets generated in the universe. 
 
-A planet Size is always dependant of 2 factors : 
-* The Radius
-* The Scale 
+A planet Size is always dependant of 2 factors: Radius and Scale 
 
-Vanilla Values for Moons & Telluric Planets : 
-Radius : 200
-Scale : 1 
-Real Size = Radius x Scale = 200
+Vanilla Values for these planets are as follows:
 
-Vanilla Values for Gas Giant :
-Radius : 80 
-Scale : 10
-Real Size = Radius x Scale = 800
+	Moons & Telluric Planets have a Radius of 200 and Scale of 1 (Real Size = Radius x Scale = 200 x 1 = 200)
 
+	Gas Giant have a Radius of 80 and Scale of 10 (Real Size = Radius x Scale = 80 x 10 = 800)
 
-## How to configure the sizes ?
+## How to configure the sizes of these planets?
 
 Go into the config files and modify : Dyson Sphere Program\BepInEx\config\touhma.dsp.galactic-scale.planet-size.cfg
+
+You can also change these parameters in r2modman in the Config editor section and pick touhma.dsp.galactic-scale.planet-size
 
 Here are the Parameters : 
 
 ***
 
-**EnableResizingFeature** : 
+**EnableResizingFeature (boolean)**: 
 *  True = the resizing of the planets is Enabled
 *  False = the resizing of the planets is Disabled
 
-### Telluric Planets & Moons Size
+### Telluric Planets & Moons Size Settings
 
 **BaseTelluricSize**
 * This should be an integer : Default --> 280
