@@ -12,11 +12,12 @@ The Planet Size Module, allows you to customize the size of the planets generate
 
 A planet Size is always dependant of 2 factors: Radius and Scale 
 
-Vanilla Values for these planets are as follows:
+**Vanilla Values for these planets are as follows:**
 
-	Moons & Telluric Planets have a Radius of 200 and Scale of 1 (Real Size = Radius x Scale = 200 x 1 = 200)
+Moons & Telluric Planets have a Radius of 200 and Scale of 1 (Real Size = Radius x Scale = 200 x 1 = 200)
 
-	Gas Giant have a Radius of 80 and Scale of 10 (Real Size = Radius x Scale = 80 x 10 = 800)
+Gas Giant have a Radius of 80 and Scale of 10 (Real Size = Radius x Scale = 80 x 10 = 800)
+
 
 ## How to configure the sizes of these planets?
 
