@@ -1,28 +1,25 @@
 ## Generalities 
 
 The orbits in vanilla are hardcoded and it's and array of float.
-When the base game generate a system it take an orbit in the list , add a bit of variation and bam ! you have an orbit
+When the base game generates a system it takes an orbit in the list, adds a bit of variation and bam! You have an orbit.
 
 With this mod you have the possibility of customizing this array, one array for the planets orbits and one for the moons orbits.
 
 ## How to modify it ?
 
-you have 6 parameters related to that part of the mod in the config file : 
+There are 6 parameters related to that part of the mod in the config file : 
 
-####  UseCustomOrbitRadiusArrayPlanets 
---> True ( enabled ) / False ( disabled ) 
+####  UseCustomOrbitRadiusArrayPlanets (boolean): True (enabled) / False (disabled)
 
-####  UseCustomOrbitRadiusArrayMoons 
---> True / False
+####  UseCustomOrbitRadiusArrayMoons (boolean): True (enabled) / False (disabled)
 
-####  CustomOrbitRadiusArrayPlanets 
---> chain of numbers in UA , example : 
+####  CustomOrbitRadiusArrayPlanets (array): Chain of numbers. Comma delimited.
 
-  CustomOrbitRadiusArrayPlanets = 0,0.3,0.7,1.1,1.5,1.9,2.3,3.5,5.3,7.7,10.8,14.7,19.5,25.3,32.2,40.3,49.7,60.5 
+**Example:** CustomOrbitRadiusArrayPlanets = 0,0.3,0.7,1.1,1.5,1.9,2.3,3.5,5.3,7.7,10.8,14.7,19.5,25.3,32.2,40.3,49.7,60.5 
 
---> Each number can be an integer or a float separated by a "," 
+Each number can be an integer or a float separated by a ","
 
-This example will translate into the code as : 
+This example will translate as follows: 
 
 * orbit of the star : 0
 * orbit 1 : 0.3 UA
@@ -31,24 +28,28 @@ This example will translate into the code as :
 * orbit 4 : 1.5 UA
 * etc ... 
 
-The first number should ALWAYS be 0 for the planet array
+The first number MUST ALWAYS be 0 in the Planet Orbit Radius Array. This is the Star's position.
 
-####  OrbitRadiusArrayPlanetNb 
---> Number of orbits for planets in the array **CustomOrbitRadiusArrayPlanets** ( minus the 0 ). On the previous example it should be 17 ( 17 + the orbit 0 ) 
+####  OrbitRadiusArrayPlanetNb (integer): Number of orbits for planets in the array **CustomOrbitRadiusArrayPlanets** (minus the 0).
+On the previous example it should be 17 ( 18 minus orbit 0 ) 
 
-####  CustomOrbitRadiusArrayMoons 
---> same as **CustomOrbitRadiusArrayPlanets** BUT do not start at 0
---> Default value : 0.048125,0.06015625,0.0751953125,0.09399414063,0.1174926758,0.1468658447, . . . ( check the file for the full value ) 
+####  CustomOrbitRadiusArrayMoons (array): Chain of numbers. Comma delimited.
+This is similar to **CustomOrbitRadiusArrayPlanets** BUT do not start at 0.
 
-####  OrbitRadiusArrayMoonsNb
---> same than **OrbitRadiusArrayPlanetNb** BUT without the minus of the first orbit ( just count how much number you have )
+Default value: 0.048125,0.06015625,0.0751953125,0.09399414063,0.1174926758,0.1468658447, . . . (check the file for the full value) 
+
+####  OrbitRadiusArrayMoonsNb (integer): Number of orbits for **OrbitRadiusArrayMoons**
+
+**DO NOT** subtract the first orbit. It does not start with zero.
 
 
 ## Notes : 
 
-The values in the orbitsArrays are base values. Each star have an orbitScaler that is applied to the orbits before generating the planet. 
+The values in the orbitsArrays are base values. Each star has an orbitScaler that is applied to the orbits before generating the planet. 
 Some big stars will have wayyy larger orbits than what you put in the array. 
 
-Same goes for the moons. The mod, if the size module is enable, will do exaclty the same depending of the size of the gas giant to avoid as much having moons inside the giant. 
+Same goes for the moons. The mod, if the size module is enabled, will do exactly the same depending of the size of the Gas Giant to avoid issues, such as having moons inside the Gas Giant. 
 
-**jumpOrbitMoonMax** & **jumpOrbitPlanetMax** --> jump the orbits in the array. up to the maximum limit ( if too much planets you will need more orbits in the array ) 
+**jumpOrbitMoonMax** & **jumpOrbitPlanetMax**: These jump the orbits in the array, up to the maximum limit.
+
+If too many planets are specified, you will need more orbits in the array.
