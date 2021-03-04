@@ -34,7 +34,7 @@ Here are the Parameters :
 
 ### Telluric Planets & Moons Size Settings
 
-**BaseTelluricSize** *(integer) : Default = 280
+**BaseTelluricSize** *(integer) : Default = 280*
 
 **MinTelluricSize**
 * This should be an integer : Default --> 80
