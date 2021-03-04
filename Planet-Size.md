@@ -34,29 +34,30 @@ Here are the Parameters :
 
 ### Telluric Planets & Moons Size Settings
 
-**BaseTelluricSize** *(integer) : Default = 280*
+**BaseTelluricSize** (integer) : Default = 280
 
-**MinTelluricSize**
-* This should be an integer : Default --> 80
+**MinTelluricSize** (integer) : Default = 80
 
-**MaxTelluricSize**
-* This should be an integer : Default --> 480
+**MaxTelluricSize** (integer) : Default = 480
 
-**BaseTelluricSizeVariationFactor**
-* This should be an integer : Default --> 200
+**BaseTelluricSizeVariationFactor** (integer) : Default = 200 (This will randomly generate a number in a range between -200 and 200 in steps of 10)
 
 The Final result will take **BaseTelluricSize** and randomly add or remove **BaseTelluricSizeVariationFactor** but keeping the value between **MinTelluricSize** & **MaxTelluricSize**
+
+Based on the defaults 280-200 = 80 = minimum size. 280+200 = 480 = maximum size.
+This Results in a Telluric Planet size ranging from 80 to 480 in steps of 10. i.e. 80, 90, 100, etc. all the way to 480.
 
 ### Gas Giant Size
 Now this one is a bit more tricky. As I said before, the scale of the gasgiant have a value of 10 so keep in mind your value will be divided by 10. 
 A value of 800 will lead to a size 800 in the end ( the vanilla size )
 
-**BaseGasGiantSize**
-* This should be an integer : Default --> 2000
+**BaseGasGiantSize** (integer) : Default = 1400
 
-**BaseGasGiantSizeVariationFactor**
-* This should be an integer : Default --> 1200
+**BaseGasGiantSizeVariationFactor** (integer) : Default = 600 (This will randomly generate a number in a range between -600 and 600 in steps of 10)
 
 The Final result will take **BaseGasGiantSize** and randomly add or remove **BaseGasGiantSizeVariationFactor** 
 
-I **_highly recommand_** to keep the minimum size of a gas giant at a minimum of 800 
+I **_highly recommand_** to keep the minimum size of a gas giant at a minimum of 800
+
+Based on the defaults 1400-600 = 800 = minimum size. 1400+600 = 2000 = maximum size.
+This Results in a Gas Giant size ranging from 800 to 2000 in steps of 10. i.e. 800, 810, 820, etc. all the way to 2000.
