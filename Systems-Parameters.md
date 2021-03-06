@@ -34,26 +34,26 @@ Each Parameters starting by : "chance" like chanceTelluricPlanet -> is a number 
 
 Here is what each number does: 
 
-**maxTelluricNb (integer):** Maximum number of Telluric (Earth like or solid planets) in the system in total
+**maxTelluricNb (integer):** Maximum number of moons in the system that orbit Telluric planets (6 in the example)
 
-**maxGasGiantNb (integer):** Maximum number of Gas Giants (Jovian planets) in the system in total
+**maxGasGiantNb (integer):** Maximum number of moons in the system that orbit Gas Giants (0 in the example)
 
-**maxMoonTelluricNb (integer):** Maximum number of moons around Telluric planets in the system in total
+**maxMoonTelluricNb (integer):** Maximum number of moons total around Telluric planets in the system (6 in the example)
 
-**maxMoonGasGiantNb (integer):** Maximum number of moons around Gas Giants in the system in total
+**maxMoonGasGiantNb (integer):** Maximum number of moons total around Gas Giants in the system (0 in the example)
 
-**jumpOrbitPlanetMax (integer):** This parameter is linked to the **customOrbitRadiusArrayPlanets** & **chanceJumpOrbitPlanet** parameter. It allows the generator to skip up to this number of orbits in the array while generating the system.
+**jumpOrbitPlanetMax (integer):** This parameter is linked to the **customOrbitRadiusArrayPlanets** & **chanceJumpOrbitPlanet** parameter. It allows the generator to skip up to this number of orbits in the array while generating the system. (4 in the example)
 
-**chanceJumpOrbitPlanets (float):** This parameter is linked to the **jumpOrbitPlanetMax** parameter. It defines the chance for the generator to skip **jumpOrbitPlanetMax** orbits in the array while generating the planets.
+**chanceJumpOrbitPlanets (float):** This parameter is linked to the **jumpOrbitPlanetMax** parameter. It defines the chance for the generator to skip **jumpOrbitPlanetMax** orbits in the array while generating the planets. (0.9 in the example)
 
-**jumpOrbitMoonMax (integer):** This parameter is linked to the **customOrbitRadiusArrayMoon** & **chanceJumpOrbitMoons** parameter. It allows the generator to skip up to this number of orbits in the array while generating the local moons in the system.
+**jumpOrbitMoonMax (integer):** This parameter is linked to the **customOrbitRadiusArrayMoon** & **chanceJumpOrbitMoons** parameter. It allows the generator to skip up to this number of orbits in the array while generating the local moons in the system. (2 in the example)
 
-**chanceJumpOrbitMoons (float):** This parameter is linked to the **jumpOrbitMoonMax** parameter. It defines the chance for the generator to skip **jumpOrbitMoonMax** orbits in the array while generating the planets.
+**chanceJumpOrbitMoons (float):** This parameter is linked to the **jumpOrbitMoonMax** parameter. It defines the chance for the generator to skip **jumpOrbitMoonMax** orbits in the array while generating the planets. (0.9 in the example)
 
-**chanceTelluricPlanet (float):** Chance for a Telluric planet to spawn.
+**chanceTelluricPlanet (float):** Chance for a Telluric planet to spawn. (0.5 in the example)
 
-**chanceGasGiant (float):** Chance for a Gas Giant to spawn.
+**chanceGasGiant (float):** Chance for a Gas Giant to spawn. (0.5 in the example)
 
-**chanceGasGiantMoon (float):** Chance for a moon around a Gas Giant to spawn.
+**chanceGasGiantMoon (float):** Chance for a moon around a Gas Giant to spawn. (0.5 in the example)
 
-**chanceMoonTelluric (float):** Chance for a moon around a Telluric planet to spawn.
+**chanceMoonTelluric (float):** Chance for a moon around a Telluric planet to spawn. (0.5 in the example)
